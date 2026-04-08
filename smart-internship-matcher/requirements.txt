@@ -1,17 +1,8 @@
-# Core ML & Data
-numpy==1.26.4
-pandas==2.2.2
-scikit-learn==1.4.2
- 
-# NLP / Sentence-BERT
-sentence-transformers==3.0.1
-transformers==4.41.2
-torch==2.3.1
- 
-# Streamlit Dashboard
-streamlit==1.35.0
-plotly==5.22.0
- 
-# Utilities
-tqdm==4.66.4
-joblib==1.4.2
+streamlit
+pandas
+numpy
+catboost
+sentence-transformers
+plotly
+joblib
+scikit-learn
